@@ -1,26 +1,123 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ===== Oaskit Design Tokens ===== */
+
+/* Light Theme (default) */
+:root[data-theme="light"] {
+  --ok-bg-primary: #ffffff;
+  --ok-bg-secondary: #f8f9fb;
+  --ok-bg-tertiary: #f0f2f5;
+  --ok-bg-elevated: #ffffff;
+  --ok-bg-input: #f0f2f5;
+  --ok-bg-hover: #e8eaef;
+
+  --ok-border: #e0e3e8;
+  --ok-border-light: #ebedf0;
+  --ok-border-focus: #3366FF;
+
+  --ok-text-primary: #111827;
+  --ok-text-secondary: #4b5563;
+  --ok-text-tertiary: #9ca3af;
+  --ok-text-disabled: #d1d5db;
+
+  --ok-accent: #3366FF;
+  --ok-accent-hover: #2952cc;
+  --ok-accent-light: #ebf0ff;
+  --ok-accent-text: #ffffff;
+
+  --ok-success: #10b981;
+  --ok-success-hover: #059669;
+  --ok-warning: #f59e0b;
+  --ok-danger: #ef4444;
+  --ok-danger-hover: #dc2626;
+  --ok-danger-light: #fef2f2;
+
+  --ok-sidebar-bg: #f8f9fb;
+  --ok-sidebar-active: #ebf0ff;
+
+  --ok-avatar-bg: #e0e3e8;
+
+  --ok-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Dark Theme */
+:root[data-theme="dark"] {
+  --ok-bg-primary: #09090b;
+  --ok-bg-secondary: #18181b;
+  --ok-bg-tertiary: #27272a;
+  --ok-bg-elevated: #18181b;
+  --ok-bg-input: #27272a;
+  --ok-bg-hover: #3f3f46;
+
+  --ok-border: #27272a;
+  --ok-border-light: #1e1e22;
+  --ok-border-focus: #3366FF;
+
+  --ok-text-primary: #fafafa;
+  --ok-text-secondary: #a1a1aa;
+  --ok-text-tertiary: #71717a;
+  --ok-text-disabled: #52525b;
+
+  --ok-accent: #3366FF;
+  --ok-accent-hover: #4d7aff;
+  --ok-accent-light: rgba(51, 102, 255, 0.15);
+  --ok-accent-text: #ffffff;
+
+  --ok-success: #10b981;
+  --ok-success-hover: #34d399;
+  --ok-warning: #f59e0b;
+  --ok-danger: #ef4444;
+  --ok-danger-hover: #f87171;
+  --ok-danger-light: rgba(239, 68, 68, 0.15);
+
+  --ok-sidebar-bg: #0f0f12;
+  --ok-sidebar-active: rgba(51, 102, 255, 0.15);
+
+  --ok-avatar-bg: #3f3f46;
+
+  --ok-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-ok-bg-primary: var(--ok-bg-primary);
+  --color-ok-bg-secondary: var(--ok-bg-secondary);
+  --color-ok-bg-tertiary: var(--ok-bg-tertiary);
+  --color-ok-bg-elevated: var(--ok-bg-elevated);
+  --color-ok-bg-input: var(--ok-bg-input);
+  --color-ok-bg-hover: var(--ok-bg-hover);
+
+  --color-ok-border: var(--ok-border);
+  --color-ok-border-light: var(--ok-border-light);
+  --color-ok-border-focus: var(--ok-border-focus);
+
+  --color-ok-text-primary: var(--ok-text-primary);
+  --color-ok-text-secondary: var(--ok-text-secondary);
+  --color-ok-text-tertiary: var(--ok-text-tertiary);
+  --color-ok-text-disabled: var(--ok-text-disabled);
+
+  --color-ok-accent: var(--ok-accent);
+  --color-ok-accent-hover: var(--ok-accent-hover);
+  --color-ok-accent-light: var(--ok-accent-light);
+  --color-ok-accent-text: var(--ok-accent-text);
+
+  --color-ok-success: var(--ok-success);
+  --color-ok-success-hover: var(--ok-success-hover);
+  --color-ok-warning: var(--ok-warning);
+  --color-ok-danger: var(--ok-danger);
+  --color-ok-danger-hover: var(--ok-danger-hover);
+  --color-ok-danger-light: var(--ok-danger-light);
+
+  --color-ok-sidebar-bg: var(--ok-sidebar-bg);
+  --color-ok-sidebar-active: var(--ok-sidebar-active);
+
+  --color-ok-avatar-bg: var(--ok-avatar-bg);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--ok-bg-primary);
+  color: var(--ok-text-primary);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
 }
